@@ -12,7 +12,7 @@
                   System.out.print("* ");
                else 
                   System.out.print("  ");
-                  Thread.sleep(50);
+               Thread.sleep(50);
             }
             System.out.print("  ");
 
